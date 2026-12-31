@@ -1,0 +1,37 @@
+gameid,datacompleteness,league,year,split,playoffs,date,game,patch,side,position,playername,playerid,teamname,teamid,champion,ban1,ban2,ban3,ban4,ban5,pick1,pick2,pick3,pick4,pick5,result
+OE-1,complete,LCS,2025, Summer,0,2025-06-01,1,25.10,Blue,top,A Top,A-top,Alpha,A,Ornn,,,,,,,,,,0
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Blue,jng,A Jungle,A-jng,Alpha,A,Sejuani,,,,,,,,,,0
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Blue,mid,A Mid,A-mid,Alpha,A,Ahri,,,,,,,,,,0
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Blue,bot,A Bot,A-bot,Alpha,A,Jinx,,,,,,,,,,0
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Blue,sup,A Support,A-sup,Alpha,A,Rell,,,,,,,,,,0
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Red,B Top,B-top,Bravo,B,Renekton,,,,,,,,,,1
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Red,jng,B Jungle,B-jng,Bravo,B,Vi,,,,,,,,,,1
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Red,mid,B Mid,B-mid,Bravo,B,Orianna,,,,,,,,,,1
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Red,bot,B Bot,B-bot,Bravo,B,Ashe,,,,,,,,,,1
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Red,sup,B Support,B-sup,Bravo,B,Nautilus,,,,,,,,,,1
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Blue,team,,,Alpha,A,,Gnar,Jayce,Leona,Vi,Ashe,,,,,0
+OE-1,complete,LCS,2025,Summer,0,2025-06-01,1,25.10,Red,team,,,Bravo,B,,Azir,Senna,Rumble,Poppy,Jinx,,,,,1
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Blue,top,A Top,A-top,Alpha,A,Ornn,,,,,,,,,,0
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Blue,jng,A Jungle,A-jng,Alpha,A,Sejuani,,,,,,,,,,0
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Blue,mid,A Mid,A-mid,Alpha,A,Ahri,,,,,,,,,,0
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Blue,bot,A Bot,A-bot,Alpha,A,Jinx,,,,,,,,,,0
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Blue,sup,A Support,A-sup,Alpha,A,Rell,,,,,,,,,,0
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Red,B Top,B-top,Bravo,B,Renekton,,,,,,,,,,1
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Red,jng,B Jungle,B-jng,Bravo,B,Vi,,,,,,,,,,1
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Red,mid,B Mid,B-mid,Bravo,B,Orianna,,,,,,,,,,1
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Red,bot,B Bot,B-bot,Bravo,B,Ashe,,,,,,,,,,1
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Red,sup,B Support,B-sup,Bravo,B,Nautilus,,,,,,,,,,1
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Blue,team,,,Alpha,A,,Gnar,Jayce,Leona,Vi,Ashe,,,,,0
+OE-2,complete,LCS,2025,Summer,0,2025-06-02,2,25.10,Red,team,,,Bravo,B,,Azir,Senna,Rumble,Poppy,Jinx,,,,,1
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Blue,top,A Top,A-top,Alpha,A,Ornn,,,,,,,,,,0
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Blue,jng,A Jungle,A-jng,Alpha,A,Sejuani,,,,,,,,,,0
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Blue,mid,A Mid,A-mid,Alpha,A,Ahri,,,,,,,,,,0
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Blue,bot,A Bot,A-bot,Alpha,A,Jinx,,,,,,,,,,0
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Blue,sup,A Support,A-sup,Alpha,A,Rell,,,,,,,,,,0
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Red,B Top,B-top,Bravo,B,Renekton,,,,,,,,,,1
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Red,jng,B Jungle,B-jng,Bravo,B,Vi,,,,,,,,,,1
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Red,mid,B Mid,B-mid,Bravo,B,Orianna,,,,,,,,,,1
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Red,bot,B Bot,B-bot,Bravo,B,Ashe,,,,,,,,,,1
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Red,sup,B Support,B-sup,Bravo,B,Nautilus,,,,,,,,,,1
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Blue,team,,,Alpha,A,,Gnar,Jayce,Leona,Vi,Ashe,,,,,0
+OE-3,complete,LCS,2025,Summer,0,2025-06-03,3,25.10,Red,team,,,Bravo,B,,Azir,Senna,Rumble,Poppy,Jinx,,,,,1
