@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install project and development dependencies
+        run: python -m pip install -e ".[dev]"
+
+      - name: Check tracked files for data
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import PurePosixPath
+
+          suffixes = {".zst", ".jsonl", ".parquet", ".duckdb", ".db", ".pkl", ".joblib"}
+          tracked = subprocess.run(
+              ["git", "ls-files", "-z"], check=True, capture_output=True
+          ).stdout.decode().split("\0")
+          forbidden = [
+              path
+              for path in tracked
+              if path
+              and (
+                  PurePosixPath(path).parts[0] == "data"
+                  or PurePosixPath(path).suffix.lower() in suffixes
+              )
+          ]
+          if forbidden:
+              raise SystemExit(f"Forbidden tracked data files: {forbidden}")
+          PY
+
+      - name: Run Ruff
+        run: ruff check .
+
+      - name: Run tests
+        run: pytest
