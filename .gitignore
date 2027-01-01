@@ -1,0 +1,46 @@
+# --- DATOS GRID: NUNCA al repo (licencia). Ni crudos ni derivados reconstruibles ---
+data/
+*.zst
+*.jsonl
+*.parquet
+*.duckdb
+*.db
+artifacts_full/
+/models/
+*.pkl
+*.joblib
+
+# --- Secretos ---
+.env
+*.key
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Privado del flujo de trabajo (prompts y logs internos) ---
+PROMPTS.md
+prompts/
+logs/*.log
+reports/grid_quality.md
+reports/rules_validation.md
+reports/depletion_findings.md
+reports/familiarity_by_game_grid.csv
+reports/figures/*.html
+*.egg-info/
+reports/candidate_game5_series.csv
+docs/AUDITORIA_Y_LOGICA.md
+
+# --- Se SUBEN a propósito (evidencia JetBrains que piden las reglas): .idea/ .junie/ .air/ ---
+# Pero sin archivos personales del IDE:
+.idea/workspace.xml
+.idea/shelf/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/httpRequests/
