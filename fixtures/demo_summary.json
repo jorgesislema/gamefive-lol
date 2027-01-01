@@ -1,0 +1,3042 @@
+{
+  "schema_version": 1,
+  "source": "synthetic demo data",
+  "synthetic": true,
+  "as_of_date": "2026-12-30",
+  "available_dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "snapshots": {
+    "2026-12-28": {
+      "teams": [
+        {
+          "name": "Northstar Foxes",
+          "players": [
+            {
+              "player_id": "demo-0-0",
+              "name": "Aster",
+              "role": "Top",
+              "pool": [
+                {
+                  "champion": "Aatrox",
+                  "n": 8,
+                  "p_shrunk": 0.68,
+                  "p_low": 0.54,
+                  "p_high": 0.82
+                },
+                {
+                  "champion": "Ahri",
+                  "n": 12,
+                  "p_shrunk": 0.645,
+                  "p_low": 0.505,
+                  "p_high": 0.785
+                },
+                {
+                  "champion": "Akali",
+                  "n": 16,
+                  "p_shrunk": 0.61,
+                  "p_low": 0.47,
+                  "p_high": 0.75
+                },
+                {
+                  "champion": "Alistar",
+                  "n": 20,
+                  "p_shrunk": 0.575,
+                  "p_low": 0.435,
+                  "p_high": 0.715
+                },
+                {
+                  "champion": "Amumu",
+                  "n": 24,
+                  "p_shrunk": 0.54,
+                  "p_low": 0.4,
+                  "p_high": 0.68
+                },
+                {
+                  "champion": "Anivia",
+                  "n": 28,
+                  "p_shrunk": 0.505,
+                  "p_low": 0.365,
+                  "p_high": 0.645
+                },
+                {
+                  "champion": "Annie",
+                  "n": 32,
+                  "p_shrunk": 0.47,
+                  "p_low": 0.33,
+                  "p_high": 0.61
+                },
+                {
+                  "champion": "Aphelios",
+                  "n": 36,
+                  "p_shrunk": 0.435,
+                  "p_low": 0.295,
+                  "p_high": 0.575
+                }
+              ],
+              "comfort_champions": [
+                "Aatrox",
+                "Ahri",
+                "Akali",
+                "Alistar"
+              ]
+            },
+            {
+              "player_id": "demo-0-1",
+              "name": "Bram",
+              "role": "Jungle",
+              "pool": [
+                {
+                  "champion": "Ashe",
+                  "n": 9,
+                  "p_shrunk": 0.688,
+                  "p_low": 0.548,
+                  "p_high": 0.828
+                },
+                {
+                  "champion": "Aurelion Sol",
+                  "n": 13,
+                  "p_shrunk": 0.653,
+                  "p_low": 0.513,
+                  "p_high": 0.793
+                },
+                {
+                  "champion": "Azir",
+                  "n": 17,
+                  "p_shrunk": 0.618,
+                  "p_low": 0.478,
+                  "p_high": 0.758
+                },
+                {
+                  "champion": "Bard",
+                  "n": 21,
+                  "p_shrunk": 0.583,
+                  "p_low": 0.443,
+                  "p_high": 0.723
+                },
+                {
+                  "champion": "Bel'Veth",
+                  "n": 25,
+                  "p_shrunk": 0.548,
+                  "p_low": 0.408,
+                  "p_high": 0.688
+                },
+                {
+                  "champion": "Blitzcrank",
+                  "n": 29,
+                  "p_shrunk": 0.513,
+                  "p_low": 0.373,
+                  "p_high": 0.653
+                },
+                {
+                  "champion": "Brand",
+                  "n": 33,
+                  "p_shrunk": 0.478,
+                  "p_low": 0.338,
+                  "p_high": 0.618
+                },
+                {
+                  "champion": "Braum",
+                  "n": 37,
+                  "p_shrunk": 0.443,
+                  "p_low": 0.303,
+                  "p_high": 0.583
+                }
+              ],
+              "comfort_champions": [
+                "Ashe",
+                "Aurelion Sol",
+                "Azir",
+                "Bard"
+              ]
+            },
+            {
+              "player_id": "demo-0-2",
+              "name": "Cyra",
+              "role": "Mid",
+              "pool": [
+                {
+                  "champion": "Briar",
+                  "n": 10,
+                  "p_shrunk": 0.696,
+                  "p_low": 0.556,
+                  "p_high": 0.836
+                },
+                {
+                  "champion": "Caitlyn",
+                  "n": 14,
+                  "p_shrunk": 0.661,
+                  "p_low": 0.521,
+                  "p_high": 0.801
+                },
+                {
+                  "champion": "Camille",
+                  "n": 18,
+                  "p_shrunk": 0.626,
+                  "p_low": 0.486,
+                  "p_high": 0.766
+                },
+                {
+                  "champion": "Cassiopeia",
+                  "n": 22,
+                  "p_shrunk": 0.591,
+                  "p_low": 0.451,
+                  "p_high": 0.731
+                },
+                {
+                  "champion": "Cho'Gath",
+                  "n": 26,
+                  "p_shrunk": 0.556,
+                  "p_low": 0.416,
+                  "p_high": 0.696
+                },
+                {
+                  "champion": "Corki",
+                  "n": 30,
+                  "p_shrunk": 0.521,
+                  "p_low": 0.381,
+                  "p_high": 0.661
+                },
+                {
+                  "champion": "Darius",
+                  "n": 34,
+                  "p_shrunk": 0.486,
+                  "p_low": 0.346,
+                  "p_high": 0.626
+                },
+                {
+                  "champion": "Diana",
+                  "n": 38,
+                  "p_shrunk": 0.451,
+                  "p_low": 0.311,
+                  "p_high": 0.591
+                }
+              ],
+              "comfort_champions": [
+                "Briar",
+                "Caitlyn",
+                "Camille",
+                "Cassiopeia"
+              ]
+            },
+            {
+              "player_id": "demo-0-3",
+              "name": "Dax",
+              "role": "Bot",
+              "pool": [
+                {
+                  "champion": "Dr. Mundo",
+                  "n": 11,
+                  "p_shrunk": 0.704,
+                  "p_low": 0.564,
+                  "p_high": 0.844
+                },
+                {
+                  "champion": "Draven",
+                  "n": 15,
+                  "p_shrunk": 0.669,
+                  "p_low": 0.529,
+                  "p_high": 0.809
+                },
+                {
+                  "champion": "Ekko",
+                  "n": 19,
+                  "p_shrunk": 0.634,
+                  "p_low": 0.494,
+                  "p_high": 0.774
+                },
+                {
+                  "champion": "Elise",
+                  "n": 23,
+                  "p_shrunk": 0.599,
+                  "p_low": 0.459,
+                  "p_high": 0.739
+                },
+                {
+                  "champion": "Evelynn",
+                  "n": 27,
+                  "p_shrunk": 0.564,
+                  "p_low": 0.424,
+                  "p_high": 0.704
+                },
+                {
+                  "champion": "Ezreal",
+                  "n": 31,
+                  "p_shrunk": 0.529,
+                  "p_low": 0.389,
+                  "p_high": 0.669
+                },
+                {
+                  "champion": "Fiddlesticks",
+                  "n": 35,
+                  "p_shrunk": 0.494,
+                  "p_low": 0.354,
+                  "p_high": 0.634
+                },
+                {
+                  "champion": "Fiora",
+                  "n": 39,
+                  "p_shrunk": 0.459,
+                  "p_low": 0.319,
+                  "p_high": 0.599
+                }
+              ],
+              "comfort_champions": [
+                "Dr. Mundo",
+                "Draven",
+                "Ekko",
+                "Elise"
+              ]
+            },
+            {
+              "player_id": "demo-0-4",
+              "name": "Eira",
+              "role": "Support",
+              "pool": [
+                {
+                  "champion": "Fizz",
+                  "n": 12,
+                  "p_shrunk": 0.712,
+                  "p_low": 0.572,
+                  "p_high": 0.852
+                },
+                {
+                  "champion": "Galio",
+                  "n": 16,
+                  "p_shrunk": 0.677,
+                  "p_low": 0.537,
+                  "p_high": 0.817
+                },
+                {
+                  "champion": "Garen",
+                  "n": 20,
+                  "p_shrunk": 0.642,
+                  "p_low": 0.502,
+                  "p_high": 0.782
+                },
+                {
+                  "champion": "Gnar",
+                  "n": 24,
+                  "p_shrunk": 0.607,
+                  "p_low": 0.467,
+                  "p_high": 0.747
+                },
+                {
+                  "champion": "Gragas",
+                  "n": 28,
+                  "p_shrunk": 0.572,
+                  "p_low": 0.432,
+                  "p_high": 0.712
+                },
+                {
+                  "champion": "Graves",
+                  "n": 32,
+                  "p_shrunk": 0.537,
+                  "p_low": 0.397,
+                  "p_high": 0.677
+                },
+                {
+                  "champion": "Gwen",
+                  "n": 36,
+                  "p_shrunk": 0.502,
+                  "p_low": 0.362,
+                  "p_high": 0.642
+                },
+                {
+                  "champion": "Hecarim",
+                  "n": 40,
+                  "p_shrunk": 0.467,
+                  "p_low": 0.327,
+                  "p_high": 0.607
+                }
+              ],
+              "comfort_champions": [
+                "Fizz",
+                "Galio",
+                "Garen",
+                "Gnar"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cobalt Comets",
+          "players": [
+            {
+              "player_id": "demo-1-0",
+              "name": "Fenn",
+              "role": "Top",
+              "pool": [
+                {
+                  "champion": "Heimerdinger",
+                  "n": 8,
+                  "p_shrunk": 0.672,
+                  "p_low": 0.532,
+                  "p_high": 0.812
+                },
+                {
+                  "champion": "Hwei",
+                  "n": 12,
+                  "p_shrunk": 0.637,
+                  "p_low": 0.497,
+                  "p_high": 0.777
+                },
+                {
+                  "champion": "Illaoi",
+                  "n": 16,
+                  "p_shrunk": 0.602,
+                  "p_low": 0.462,
+                  "p_high": 0.742
+                },
+                {
+                  "champion": "Irelia",
+                  "n": 20,
+                  "p_shrunk": 0.567,
+                  "p_low": 0.427,
+                  "p_high": 0.707
+                },
+                {
+                  "champion": "Ivern",
+                  "n": 24,
+                  "p_shrunk": 0.532,
+                  "p_low": 0.392,
+                  "p_high": 0.672
+                },
+                {
+                  "champion": "Janna",
+                  "n": 28,
+                  "p_shrunk": 0.497,
+                  "p_low": 0.357,
+                  "p_high": 0.637
+                },
+                {
+                  "champion": "Jarvan IV",
+                  "n": 32,
+                  "p_shrunk": 0.462,
+                  "p_low": 0.322,
+                  "p_high": 0.602
+                },
+                {
+                  "champion": "Jax",
+                  "n": 36,
+                  "p_shrunk": 0.427,
+                  "p_low": 0.287,
+                  "p_high": 0.567
+                }
+              ],
+              "comfort_champions": [
+                "Heimerdinger",
+                "Hwei",
+                "Illaoi",
+                "Irelia"
+              ]
+            },
+            {
+              "player_id": "demo-1-1",
+              "name": "Gale",
+              "role": "Jungle",
+              "pool": [
+                {
+                  "champion": "Jayce",
+                  "n": 9,
+                  "p_shrunk": 0.68,
+                  "p_low": 0.54,
+                  "p_high": 0.82
+                },
+                {
+                  "champion": "Jhin",
+                  "n": 13,
+                  "p_shrunk": 0.645,
+                  "p_low": 0.505,
+                  "p_high": 0.785
+                },
+                {
+                  "champion": "Jinx",
+                  "n": 17,
+                  "p_shrunk": 0.61,
+                  "p_low": 0.47,
+                  "p_high": 0.75
+                },
+                {
+                  "champion": "Kai'Sa",
+                  "n": 21,
+                  "p_shrunk": 0.575,
+                  "p_low": 0.435,
+                  "p_high": 0.715
+                },
+                {
+                  "champion": "Kalista",
+                  "n": 25,
+                  "p_shrunk": 0.54,
+                  "p_low": 0.4,
+                  "p_high": 0.68
+                },
+                {
+                  "champion": "Karma",
+                  "n": 29,
+                  "p_shrunk": 0.505,
+                  "p_low": 0.365,
+                  "p_high": 0.645
+                },
+                {
+                  "champion": "Karthus",
+                  "n": 33,
+                  "p_shrunk": 0.47,
+                  "p_low": 0.33,
+                  "p_high": 0.61
+                },
+                {
+                  "champion": "Kassadin",
+                  "n": 37,
+                  "p_shrunk": 0.435,
+                  "p_low": 0.295,
+                  "p_high": 0.575
+                }
+              ],
+              "comfort_champions": [
+                "Jayce",
+                "Jhin",
+                "Jinx",
+                "Kai'Sa"
+              ]
+            },
+            {
+              "player_id": "demo-1-2",
+              "name": "Hale",
+              "role": "Mid",
+              "pool": [
+                {
+                  "champion": "Katarina",
+                  "n": 10,
+                  "p_shrunk": 0.688,
+                  "p_low": 0.548,
+                  "p_high": 0.828
+                },
+                {
+                  "champion": "Kayle",
+                  "n": 14,
+                  "p_shrunk": 0.653,
+                  "p_low": 0.513,
+                  "p_high": 0.793
+                },
+                {
+                  "champion": "Kayn",
+                  "n": 18,
+                  "p_shrunk": 0.618,
+                  "p_low": 0.478,
+                  "p_high": 0.758
+                },
+                {
+                  "champion": "Kennen",
+                  "n": 22,
+                  "p_shrunk": 0.583,
+                  "p_low": 0.443,
+                  "p_high": 0.723
+                },
+                {
+                  "champion": "Kha'Zix",
+                  "n": 26,
+                  "p_shrunk": 0.548,
+                  "p_low": 0.408,
+                  "p_high": 0.688
+                },
+                {
+                  "champion": "Kindred",
+                  "n": 30,
+                  "p_shrunk": 0.513,
+                  "p_low": 0.373,
+                  "p_high": 0.653
+                },
+                {
+                  "champion": "Kled",
+                  "n": 34,
+                  "p_shrunk": 0.478,
+                  "p_low": 0.338,
+                  "p_high": 0.618
+                },
+                {
+                  "champion": "Kog'Maw",
+                  "n": 38,
+                  "p_shrunk": 0.443,
+                  "p_low": 0.303,
+                  "p_high": 0.583
+                }
+              ],
+              "comfort_champions": [
+                "Katarina",
+                "Kayle",
+                "Kayn",
+                "Kennen"
+              ]
+            },
+            {
+              "player_id": "demo-1-3",
+              "name": "Iona",
+              "role": "Bot",
+              "pool": [
+                {
+                  "champion": "LeBlanc",
+                  "n": 11,
+                  "p_shrunk": 0.696,
+                  "p_low": 0.556,
+                  "p_high": 0.836
+                },
+                {
+                  "champion": "Lee Sin",
+                  "n": 15,
+                  "p_shrunk": 0.661,
+                  "p_low": 0.521,
+                  "p_high": 0.801
+                },
+                {
+                  "champion": "Leona",
+                  "n": 19,
+                  "p_shrunk": 0.626,
+                  "p_low": 0.486,
+                  "p_high": 0.766
+                },
+                {
+                  "champion": "Lillia",
+                  "n": 23,
+                  "p_shrunk": 0.591,
+                  "p_low": 0.451,
+                  "p_high": 0.731
+                },
+                {
+                  "champion": "Lissandra",
+                  "n": 27,
+                  "p_shrunk": 0.556,
+                  "p_low": 0.416,
+                  "p_high": 0.696
+                },
+                {
+                  "champion": "Lucian",
+                  "n": 31,
+                  "p_shrunk": 0.521,
+                  "p_low": 0.381,
+                  "p_high": 0.661
+                },
+                {
+                  "champion": "Lulu",
+                  "n": 35,
+                  "p_shrunk": 0.486,
+                  "p_low": 0.346,
+                  "p_high": 0.626
+                },
+                {
+                  "champion": "Lux",
+                  "n": 39,
+                  "p_shrunk": 0.451,
+                  "p_low": 0.311,
+                  "p_high": 0.591
+                }
+              ],
+              "comfort_champions": [
+                "LeBlanc",
+                "Lee Sin",
+                "Leona",
+                "Lillia"
+              ]
+            },
+            {
+              "player_id": "demo-1-4",
+              "name": "Jory",
+              "role": "Support",
+              "pool": [
+                {
+                  "champion": "Malphite",
+                  "n": 12,
+                  "p_shrunk": 0.704,
+                  "p_low": 0.564,
+                  "p_high": 0.844
+                },
+                {
+                  "champion": "Maokai",
+                  "n": 16,
+                  "p_shrunk": 0.669,
+                  "p_low": 0.529,
+                  "p_high": 0.809
+                },
+                {
+                  "champion": "Master Yi",
+                  "n": 20,
+                  "p_shrunk": 0.634,
+                  "p_low": 0.494,
+                  "p_high": 0.774
+                },
+                {
+                  "champion": "Milio",
+                  "n": 24,
+                  "p_shrunk": 0.599,
+                  "p_low": 0.459,
+                  "p_high": 0.739
+                },
+                {
+                  "champion": "Miss Fortune",
+                  "n": 28,
+                  "p_shrunk": 0.564,
+                  "p_low": 0.424,
+                  "p_high": 0.704
+                },
+                {
+                  "champion": "Mordekaiser",
+                  "n": 32,
+                  "p_shrunk": 0.529,
+                  "p_low": 0.389,
+                  "p_high": 0.669
+                },
+                {
+                  "champion": "Morgana",
+                  "n": 36,
+                  "p_shrunk": 0.494,
+                  "p_low": 0.354,
+                  "p_high": 0.634
+                },
+                {
+                  "champion": "Nami",
+                  "n": 40,
+                  "p_shrunk": 0.459,
+                  "p_low": 0.319,
+                  "p_high": 0.599
+                }
+              ],
+              "comfort_champions": [
+                "Malphite",
+                "Maokai",
+                "Master Yi",
+                "Milio"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-29": {
+      "teams": [
+        {
+          "name": "Northstar Foxes",
+          "players": [
+            {
+              "player_id": "demo-0-0",
+              "name": "Aster",
+              "role": "Top",
+              "pool": [
+                {
+                  "champion": "Aatrox",
+                  "n": 10,
+                  "p_shrunk": 0.685,
+                  "p_low": 0.545,
+                  "p_high": 0.825
+                },
+                {
+                  "champion": "Ahri",
+                  "n": 14,
+                  "p_shrunk": 0.65,
+                  "p_low": 0.51,
+                  "p_high": 0.79
+                },
+                {
+                  "champion": "Akali",
+                  "n": 18,
+                  "p_shrunk": 0.615,
+                  "p_low": 0.475,
+                  "p_high": 0.755
+                },
+                {
+                  "champion": "Alistar",
+                  "n": 22,
+                  "p_shrunk": 0.58,
+                  "p_low": 0.44,
+                  "p_high": 0.72
+                },
+                {
+                  "champion": "Amumu",
+                  "n": 26,
+                  "p_shrunk": 0.545,
+                  "p_low": 0.405,
+                  "p_high": 0.685
+                },
+                {
+                  "champion": "Anivia",
+                  "n": 30,
+                  "p_shrunk": 0.51,
+                  "p_low": 0.37,
+                  "p_high": 0.65
+                },
+                {
+                  "champion": "Annie",
+                  "n": 34,
+                  "p_shrunk": 0.475,
+                  "p_low": 0.335,
+                  "p_high": 0.615
+                },
+                {
+                  "champion": "Aphelios",
+                  "n": 38,
+                  "p_shrunk": 0.44,
+                  "p_low": 0.3,
+                  "p_high": 0.58
+                }
+              ],
+              "comfort_champions": [
+                "Aatrox",
+                "Ahri",
+                "Akali",
+                "Alistar"
+              ]
+            },
+            {
+              "player_id": "demo-0-1",
+              "name": "Bram",
+              "role": "Jungle",
+              "pool": [
+                {
+                  "champion": "Ashe",
+                  "n": 11,
+                  "p_shrunk": 0.693,
+                  "p_low": 0.553,
+                  "p_high": 0.833
+                },
+                {
+                  "champion": "Aurelion Sol",
+                  "n": 15,
+                  "p_shrunk": 0.658,
+                  "p_low": 0.518,
+                  "p_high": 0.798
+                },
+                {
+                  "champion": "Azir",
+                  "n": 19,
+                  "p_shrunk": 0.623,
+                  "p_low": 0.483,
+                  "p_high": 0.763
+                },
+                {
+                  "champion": "Bard",
+                  "n": 23,
+                  "p_shrunk": 0.588,
+                  "p_low": 0.448,
+                  "p_high": 0.728
+                },
+                {
+                  "champion": "Bel'Veth",
+                  "n": 27,
+                  "p_shrunk": 0.553,
+                  "p_low": 0.413,
+                  "p_high": 0.693
+                },
+                {
+                  "champion": "Blitzcrank",
+                  "n": 31,
+                  "p_shrunk": 0.518,
+                  "p_low": 0.378,
+                  "p_high": 0.658
+                },
+                {
+                  "champion": "Brand",
+                  "n": 35,
+                  "p_shrunk": 0.483,
+                  "p_low": 0.343,
+                  "p_high": 0.623
+                },
+                {
+                  "champion": "Braum",
+                  "n": 39,
+                  "p_shrunk": 0.448,
+                  "p_low": 0.308,
+                  "p_high": 0.588
+                }
+              ],
+              "comfort_champions": [
+                "Ashe",
+                "Aurelion Sol",
+                "Azir",
+                "Bard"
+              ]
+            },
+            {
+              "player_id": "demo-0-2",
+              "name": "Cyra",
+              "role": "Mid",
+              "pool": [
+                {
+                  "champion": "Briar",
+                  "n": 12,
+                  "p_shrunk": 0.701,
+                  "p_low": 0.561,
+                  "p_high": 0.841
+                },
+                {
+                  "champion": "Caitlyn",
+                  "n": 16,
+                  "p_shrunk": 0.666,
+                  "p_low": 0.526,
+                  "p_high": 0.806
+                },
+                {
+                  "champion": "Camille",
+                  "n": 20,
+                  "p_shrunk": 0.631,
+                  "p_low": 0.491,
+                  "p_high": 0.771
+                },
+                {
+                  "champion": "Cassiopeia",
+                  "n": 24,
+                  "p_shrunk": 0.596,
+                  "p_low": 0.456,
+                  "p_high": 0.736
+                },
+                {
+                  "champion": "Cho'Gath",
+                  "n": 28,
+                  "p_shrunk": 0.561,
+                  "p_low": 0.421,
+                  "p_high": 0.701
+                },
+                {
+                  "champion": "Corki",
+                  "n": 32,
+                  "p_shrunk": 0.526,
+                  "p_low": 0.386,
+                  "p_high": 0.666
+                },
+                {
+                  "champion": "Darius",
+                  "n": 36,
+                  "p_shrunk": 0.491,
+                  "p_low": 0.351,
+                  "p_high": 0.631
+                },
+                {
+                  "champion": "Diana",
+                  "n": 40,
+                  "p_shrunk": 0.456,
+                  "p_low": 0.316,
+                  "p_high": 0.596
+                }
+              ],
+              "comfort_champions": [
+                "Briar",
+                "Caitlyn",
+                "Camille",
+                "Cassiopeia"
+              ]
+            },
+            {
+              "player_id": "demo-0-3",
+              "name": "Dax",
+              "role": "Bot",
+              "pool": [
+                {
+                  "champion": "Dr. Mundo",
+                  "n": 13,
+                  "p_shrunk": 0.709,
+                  "p_low": 0.569,
+                  "p_high": 0.849
+                },
+                {
+                  "champion": "Draven",
+                  "n": 17,
+                  "p_shrunk": 0.674,
+                  "p_low": 0.534,
+                  "p_high": 0.814
+                },
+                {
+                  "champion": "Ekko",
+                  "n": 21,
+                  "p_shrunk": 0.639,
+                  "p_low": 0.499,
+                  "p_high": 0.779
+                },
+                {
+                  "champion": "Elise",
+                  "n": 25,
+                  "p_shrunk": 0.604,
+                  "p_low": 0.464,
+                  "p_high": 0.744
+                },
+                {
+                  "champion": "Evelynn",
+                  "n": 29,
+                  "p_shrunk": 0.569,
+                  "p_low": 0.429,
+                  "p_high": 0.709
+                },
+                {
+                  "champion": "Ezreal",
+                  "n": 33,
+                  "p_shrunk": 0.534,
+                  "p_low": 0.394,
+                  "p_high": 0.674
+                },
+                {
+                  "champion": "Fiddlesticks",
+                  "n": 37,
+                  "p_shrunk": 0.499,
+                  "p_low": 0.359,
+                  "p_high": 0.639
+                },
+                {
+                  "champion": "Fiora",
+                  "n": 41,
+                  "p_shrunk": 0.464,
+                  "p_low": 0.324,
+                  "p_high": 0.604
+                }
+              ],
+              "comfort_champions": [
+                "Dr. Mundo",
+                "Draven",
+                "Ekko",
+                "Elise"
+              ]
+            },
+            {
+              "player_id": "demo-0-4",
+              "name": "Eira",
+              "role": "Support",
+              "pool": [
+                {
+                  "champion": "Fizz",
+                  "n": 14,
+                  "p_shrunk": 0.717,
+                  "p_low": 0.577,
+                  "p_high": 0.857
+                },
+                {
+                  "champion": "Galio",
+                  "n": 18,
+                  "p_shrunk": 0.682,
+                  "p_low": 0.542,
+                  "p_high": 0.822
+                },
+                {
+                  "champion": "Garen",
+                  "n": 22,
+                  "p_shrunk": 0.647,
+                  "p_low": 0.507,
+                  "p_high": 0.787
+                },
+                {
+                  "champion": "Gnar",
+                  "n": 26,
+                  "p_shrunk": 0.612,
+                  "p_low": 0.472,
+                  "p_high": 0.752
+                },
+                {
+                  "champion": "Gragas",
+                  "n": 30,
+                  "p_shrunk": 0.577,
+                  "p_low": 0.437,
+                  "p_high": 0.717
+                },
+                {
+                  "champion": "Graves",
+                  "n": 34,
+                  "p_shrunk": 0.542,
+                  "p_low": 0.402,
+                  "p_high": 0.682
+                },
+                {
+                  "champion": "Gwen",
+                  "n": 38,
+                  "p_shrunk": 0.507,
+                  "p_low": 0.367,
+                  "p_high": 0.647
+                },
+                {
+                  "champion": "Hecarim",
+                  "n": 42,
+                  "p_shrunk": 0.472,
+                  "p_low": 0.332,
+                  "p_high": 0.612
+                }
+              ],
+              "comfort_champions": [
+                "Fizz",
+                "Galio",
+                "Garen",
+                "Gnar"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cobalt Comets",
+          "players": [
+            {
+              "player_id": "demo-1-0",
+              "name": "Fenn",
+              "role": "Top",
+              "pool": [
+                {
+                  "champion": "Heimerdinger",
+                  "n": 10,
+                  "p_shrunk": 0.677,
+                  "p_low": 0.537,
+                  "p_high": 0.817
+                },
+                {
+                  "champion": "Hwei",
+                  "n": 14,
+                  "p_shrunk": 0.642,
+                  "p_low": 0.502,
+                  "p_high": 0.782
+                },
+                {
+                  "champion": "Illaoi",
+                  "n": 18,
+                  "p_shrunk": 0.607,
+                  "p_low": 0.467,
+                  "p_high": 0.747
+                },
+                {
+                  "champion": "Irelia",
+                  "n": 22,
+                  "p_shrunk": 0.572,
+                  "p_low": 0.432,
+                  "p_high": 0.712
+                },
+                {
+                  "champion": "Ivern",
+                  "n": 26,
+                  "p_shrunk": 0.537,
+                  "p_low": 0.397,
+                  "p_high": 0.677
+                },
+                {
+                  "champion": "Janna",
+                  "n": 30,
+                  "p_shrunk": 0.502,
+                  "p_low": 0.362,
+                  "p_high": 0.642
+                },
+                {
+                  "champion": "Jarvan IV",
+                  "n": 34,
+                  "p_shrunk": 0.467,
+                  "p_low": 0.327,
+                  "p_high": 0.607
+                },
+                {
+                  "champion": "Jax",
+                  "n": 38,
+                  "p_shrunk": 0.432,
+                  "p_low": 0.292,
+                  "p_high": 0.572
+                }
+              ],
+              "comfort_champions": [
+                "Heimerdinger",
+                "Hwei",
+                "Illaoi",
+                "Irelia"
+              ]
+            },
+            {
+              "player_id": "demo-1-1",
+              "name": "Gale",
+              "role": "Jungle",
+              "pool": [
+                {
+                  "champion": "Jayce",
+                  "n": 11,
+                  "p_shrunk": 0.685,
+                  "p_low": 0.545,
+                  "p_high": 0.825
+                },
+                {
+                  "champion": "Jhin",
+                  "n": 15,
+                  "p_shrunk": 0.65,
+                  "p_low": 0.51,
+                  "p_high": 0.79
+                },
+                {
+                  "champion": "Jinx",
+                  "n": 19,
+                  "p_shrunk": 0.615,
+                  "p_low": 0.475,
+                  "p_high": 0.755
+                },
+                {
+                  "champion": "Kai'Sa",
+                  "n": 23,
+                  "p_shrunk": 0.58,
+                  "p_low": 0.44,
+                  "p_high": 0.72
+                },
+                {
+                  "champion": "Kalista",
+                  "n": 27,
+                  "p_shrunk": 0.545,
+                  "p_low": 0.405,
+                  "p_high": 0.685
+                },
+                {
+                  "champion": "Karma",
+                  "n": 31,
+                  "p_shrunk": 0.51,
+                  "p_low": 0.37,
+                  "p_high": 0.65
+                },
+                {
+                  "champion": "Karthus",
+                  "n": 35,
+                  "p_shrunk": 0.475,
+                  "p_low": 0.335,
+                  "p_high": 0.615
+                },
+                {
+                  "champion": "Kassadin",
+                  "n": 39,
+                  "p_shrunk": 0.44,
+                  "p_low": 0.3,
+                  "p_high": 0.58
+                }
+              ],
+              "comfort_champions": [
+                "Jayce",
+                "Jhin",
+                "Jinx",
+                "Kai'Sa"
+              ]
+            },
+            {
+              "player_id": "demo-1-2",
+              "name": "Hale",
+              "role": "Mid",
+              "pool": [
+                {
+                  "champion": "Katarina",
+                  "n": 12,
+                  "p_shrunk": 0.693,
+                  "p_low": 0.553,
+                  "p_high": 0.833
+                },
+                {
+                  "champion": "Kayle",
+                  "n": 16,
+                  "p_shrunk": 0.658,
+                  "p_low": 0.518,
+                  "p_high": 0.798
+                },
+                {
+                  "champion": "Kayn",
+                  "n": 20,
+                  "p_shrunk": 0.623,
+                  "p_low": 0.483,
+                  "p_high": 0.763
+                },
+                {
+                  "champion": "Kennen",
+                  "n": 24,
+                  "p_shrunk": 0.588,
+                  "p_low": 0.448,
+                  "p_high": 0.728
+                },
+                {
+                  "champion": "Kha'Zix",
+                  "n": 28,
+                  "p_shrunk": 0.553,
+                  "p_low": 0.413,
+                  "p_high": 0.693
+                },
+                {
+                  "champion": "Kindred",
+                  "n": 32,
+                  "p_shrunk": 0.518,
+                  "p_low": 0.378,
+                  "p_high": 0.658
+                },
+                {
+                  "champion": "Kled",
+                  "n": 36,
+                  "p_shrunk": 0.483,
+                  "p_low": 0.343,
+                  "p_high": 0.623
+                },
+                {
+                  "champion": "Kog'Maw",
+                  "n": 40,
+                  "p_shrunk": 0.448,
+                  "p_low": 0.308,
+                  "p_high": 0.588
+                }
+              ],
+              "comfort_champions": [
+                "Katarina",
+                "Kayle",
+                "Kayn",
+                "Kennen"
+              ]
+            },
+            {
+              "player_id": "demo-1-3",
+              "name": "Iona",
+              "role": "Bot",
+              "pool": [
+                {
+                  "champion": "LeBlanc",
+                  "n": 13,
+                  "p_shrunk": 0.701,
+                  "p_low": 0.561,
+                  "p_high": 0.841
+                },
+                {
+                  "champion": "Lee Sin",
+                  "n": 17,
+                  "p_shrunk": 0.666,
+                  "p_low": 0.526,
+                  "p_high": 0.806
+                },
+                {
+                  "champion": "Leona",
+                  "n": 21,
+                  "p_shrunk": 0.631,
+                  "p_low": 0.491,
+                  "p_high": 0.771
+                },
+                {
+                  "champion": "Lillia",
+                  "n": 25,
+                  "p_shrunk": 0.596,
+                  "p_low": 0.456,
+                  "p_high": 0.736
+                },
+                {
+                  "champion": "Lissandra",
+                  "n": 29,
+                  "p_shrunk": 0.561,
+                  "p_low": 0.421,
+                  "p_high": 0.701
+                },
+                {
+                  "champion": "Lucian",
+                  "n": 33,
+                  "p_shrunk": 0.526,
+                  "p_low": 0.386,
+                  "p_high": 0.666
+                },
+                {
+                  "champion": "Lulu",
+                  "n": 37,
+                  "p_shrunk": 0.491,
+                  "p_low": 0.351,
+                  "p_high": 0.631
+                },
+                {
+                  "champion": "Lux",
+                  "n": 41,
+                  "p_shrunk": 0.456,
+                  "p_low": 0.316,
+                  "p_high": 0.596
+                }
+              ],
+              "comfort_champions": [
+                "LeBlanc",
+                "Lee Sin",
+                "Leona",
+                "Lillia"
+              ]
+            },
+            {
+              "player_id": "demo-1-4",
+              "name": "Jory",
+              "role": "Support",
+              "pool": [
+                {
+                  "champion": "Malphite",
+                  "n": 14,
+                  "p_shrunk": 0.709,
+                  "p_low": 0.569,
+                  "p_high": 0.849
+                },
+                {
+                  "champion": "Maokai",
+                  "n": 18,
+                  "p_shrunk": 0.674,
+                  "p_low": 0.534,
+                  "p_high": 0.814
+                },
+                {
+                  "champion": "Master Yi",
+                  "n": 22,
+                  "p_shrunk": 0.639,
+                  "p_low": 0.499,
+                  "p_high": 0.779
+                },
+                {
+                  "champion": "Milio",
+                  "n": 26,
+                  "p_shrunk": 0.604,
+                  "p_low": 0.464,
+                  "p_high": 0.744
+                },
+                {
+                  "champion": "Miss Fortune",
+                  "n": 30,
+                  "p_shrunk": 0.569,
+                  "p_low": 0.429,
+                  "p_high": 0.709
+                },
+                {
+                  "champion": "Mordekaiser",
+                  "n": 34,
+                  "p_shrunk": 0.534,
+                  "p_low": 0.394,
+                  "p_high": 0.674
+                },
+                {
+                  "champion": "Morgana",
+                  "n": 38,
+                  "p_shrunk": 0.499,
+                  "p_low": 0.359,
+                  "p_high": 0.639
+                },
+                {
+                  "champion": "Nami",
+                  "n": 42,
+                  "p_shrunk": 0.464,
+                  "p_low": 0.324,
+                  "p_high": 0.604
+                }
+              ],
+              "comfort_champions": [
+                "Malphite",
+                "Maokai",
+                "Master Yi",
+                "Milio"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-30": {
+      "teams": [
+        {
+          "name": "Northstar Foxes",
+          "players": [
+            {
+              "player_id": "demo-0-0",
+              "name": "Aster",
+              "role": "Top",
+              "pool": [
+                {
+                  "champion": "Aatrox",
+                  "n": 12,
+                  "p_shrunk": 0.69,
+                  "p_low": 0.55,
+                  "p_high": 0.83
+                },
+                {
+                  "champion": "Ahri",
+                  "n": 16,
+                  "p_shrunk": 0.655,
+                  "p_low": 0.515,
+                  "p_high": 0.795
+                },
+                {
+                  "champion": "Akali",
+                  "n": 20,
+                  "p_shrunk": 0.62,
+                  "p_low": 0.48,
+                  "p_high": 0.76
+                },
+                {
+                  "champion": "Alistar",
+                  "n": 24,
+                  "p_shrunk": 0.585,
+                  "p_low": 0.445,
+                  "p_high": 0.725
+                },
+                {
+                  "champion": "Amumu",
+                  "n": 28,
+                  "p_shrunk": 0.55,
+                  "p_low": 0.41,
+                  "p_high": 0.69
+                },
+                {
+                  "champion": "Anivia",
+                  "n": 32,
+                  "p_shrunk": 0.515,
+                  "p_low": 0.375,
+                  "p_high": 0.655
+                },
+                {
+                  "champion": "Annie",
+                  "n": 36,
+                  "p_shrunk": 0.48,
+                  "p_low": 0.34,
+                  "p_high": 0.62
+                },
+                {
+                  "champion": "Aphelios",
+                  "n": 40,
+                  "p_shrunk": 0.445,
+                  "p_low": 0.305,
+                  "p_high": 0.585
+                }
+              ],
+              "comfort_champions": [
+                "Aatrox",
+                "Ahri",
+                "Akali",
+                "Alistar"
+              ]
+            },
+            {
+              "player_id": "demo-0-1",
+              "name": "Bram",
+              "role": "Jungle",
+              "pool": [
+                {
+                  "champion": "Ashe",
+                  "n": 13,
+                  "p_shrunk": 0.698,
+                  "p_low": 0.558,
+                  "p_high": 0.838
+                },
+                {
+                  "champion": "Aurelion Sol",
+                  "n": 17,
+                  "p_shrunk": 0.663,
+                  "p_low": 0.523,
+                  "p_high": 0.803
+                },
+                {
+                  "champion": "Azir",
+                  "n": 21,
+                  "p_shrunk": 0.628,
+                  "p_low": 0.488,
+                  "p_high": 0.768
+                },
+                {
+                  "champion": "Bard",
+                  "n": 25,
+                  "p_shrunk": 0.593,
+                  "p_low": 0.453,
+                  "p_high": 0.733
+                },
+                {
+                  "champion": "Bel'Veth",
+                  "n": 29,
+                  "p_shrunk": 0.558,
+                  "p_low": 0.418,
+                  "p_high": 0.698
+                },
+                {
+                  "champion": "Blitzcrank",
+                  "n": 33,
+                  "p_shrunk": 0.523,
+                  "p_low": 0.383,
+                  "p_high": 0.663
+                },
+                {
+                  "champion": "Brand",
+                  "n": 37,
+                  "p_shrunk": 0.488,
+                  "p_low": 0.348,
+                  "p_high": 0.628
+                },
+                {
+                  "champion": "Braum",
+                  "n": 41,
+                  "p_shrunk": 0.453,
+                  "p_low": 0.313,
+                  "p_high": 0.593
+                }
+              ],
+              "comfort_champions": [
+                "Ashe",
+                "Aurelion Sol",
+                "Azir",
+                "Bard"
+              ]
+            },
+            {
+              "player_id": "demo-0-2",
+              "name": "Cyra",
+              "role": "Mid",
+              "pool": [
+                {
+                  "champion": "Briar",
+                  "n": 14,
+                  "p_shrunk": 0.706,
+                  "p_low": 0.566,
+                  "p_high": 0.846
+                },
+                {
+                  "champion": "Caitlyn",
+                  "n": 18,
+                  "p_shrunk": 0.671,
+                  "p_low": 0.531,
+                  "p_high": 0.811
+                },
+                {
+                  "champion": "Camille",
+                  "n": 22,
+                  "p_shrunk": 0.636,
+                  "p_low": 0.496,
+                  "p_high": 0.776
+                },
+                {
+                  "champion": "Cassiopeia",
+                  "n": 26,
+                  "p_shrunk": 0.601,
+                  "p_low": 0.461,
+                  "p_high": 0.741
+                },
+                {
+                  "champion": "Cho'Gath",
+                  "n": 30,
+                  "p_shrunk": 0.566,
+                  "p_low": 0.426,
+                  "p_high": 0.706
+                },
+                {
+                  "champion": "Corki",
+                  "n": 34,
+                  "p_shrunk": 0.531,
+                  "p_low": 0.391,
+                  "p_high": 0.671
+                },
+                {
+                  "champion": "Darius",
+                  "n": 38,
+                  "p_shrunk": 0.496,
+                  "p_low": 0.356,
+                  "p_high": 0.636
+                },
+                {
+                  "champion": "Diana",
+                  "n": 42,
+                  "p_shrunk": 0.461,
+                  "p_low": 0.321,
+                  "p_high": 0.601
+                }
+              ],
+              "comfort_champions": [
+                "Briar",
+                "Caitlyn",
+                "Camille",
+                "Cassiopeia"
+              ]
+            },
+            {
+              "player_id": "demo-0-3",
+              "name": "Dax",
+              "role": "Bot",
+              "pool": [
+                {
+                  "champion": "Dr. Mundo",
+                  "n": 15,
+                  "p_shrunk": 0.714,
+                  "p_low": 0.574,
+                  "p_high": 0.854
+                },
+                {
+                  "champion": "Draven",
+                  "n": 19,
+                  "p_shrunk": 0.679,
+                  "p_low": 0.539,
+                  "p_high": 0.819
+                },
+                {
+                  "champion": "Ekko",
+                  "n": 23,
+                  "p_shrunk": 0.644,
+                  "p_low": 0.504,
+                  "p_high": 0.784
+                },
+                {
+                  "champion": "Elise",
+                  "n": 27,
+                  "p_shrunk": 0.609,
+                  "p_low": 0.469,
+                  "p_high": 0.749
+                },
+                {
+                  "champion": "Evelynn",
+                  "n": 31,
+                  "p_shrunk": 0.574,
+                  "p_low": 0.434,
+                  "p_high": 0.714
+                },
+                {
+                  "champion": "Ezreal",
+                  "n": 35,
+                  "p_shrunk": 0.539,
+                  "p_low": 0.399,
+                  "p_high": 0.679
+                },
+                {
+                  "champion": "Fiddlesticks",
+                  "n": 39,
+                  "p_shrunk": 0.504,
+                  "p_low": 0.364,
+                  "p_high": 0.644
+                },
+                {
+                  "champion": "Fiora",
+                  "n": 43,
+                  "p_shrunk": 0.469,
+                  "p_low": 0.329,
+                  "p_high": 0.609
+                }
+              ],
+              "comfort_champions": [
+                "Dr. Mundo",
+                "Draven",
+                "Ekko",
+                "Elise"
+              ]
+            },
+            {
+              "player_id": "demo-0-4",
+              "name": "Eira",
+              "role": "Support",
+              "pool": [
+                {
+                  "champion": "Fizz",
+                  "n": 16,
+                  "p_shrunk": 0.722,
+                  "p_low": 0.582,
+                  "p_high": 0.862
+                },
+                {
+                  "champion": "Galio",
+                  "n": 20,
+                  "p_shrunk": 0.687,
+                  "p_low": 0.547,
+                  "p_high": 0.827
+                },
+                {
+                  "champion": "Garen",
+                  "n": 24,
+                  "p_shrunk": 0.652,
+                  "p_low": 0.512,
+                  "p_high": 0.792
+                },
+                {
+                  "champion": "Gnar",
+                  "n": 28,
+                  "p_shrunk": 0.617,
+                  "p_low": 0.477,
+                  "p_high": 0.757
+                },
+                {
+                  "champion": "Gragas",
+                  "n": 32,
+                  "p_shrunk": 0.582,
+                  "p_low": 0.442,
+                  "p_high": 0.722
+                },
+                {
+                  "champion": "Graves",
+                  "n": 36,
+                  "p_shrunk": 0.547,
+                  "p_low": 0.407,
+                  "p_high": 0.687
+                },
+                {
+                  "champion": "Gwen",
+                  "n": 40,
+                  "p_shrunk": 0.512,
+                  "p_low": 0.372,
+                  "p_high": 0.652
+                },
+                {
+                  "champion": "Hecarim",
+                  "n": 44,
+                  "p_shrunk": 0.477,
+                  "p_low": 0.337,
+                  "p_high": 0.617
+                }
+              ],
+              "comfort_champions": [
+                "Fizz",
+                "Galio",
+                "Garen",
+                "Gnar"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cobalt Comets",
+          "players": [
+            {
+              "player_id": "demo-1-0",
+              "name": "Fenn",
+              "role": "Top",
+              "pool": [
+                {
+                  "champion": "Heimerdinger",
+                  "n": 12,
+                  "p_shrunk": 0.682,
+                  "p_low": 0.542,
+                  "p_high": 0.822
+                },
+                {
+                  "champion": "Hwei",
+                  "n": 16,
+                  "p_shrunk": 0.647,
+                  "p_low": 0.507,
+                  "p_high": 0.787
+                },
+                {
+                  "champion": "Illaoi",
+                  "n": 20,
+                  "p_shrunk": 0.612,
+                  "p_low": 0.472,
+                  "p_high": 0.752
+                },
+                {
+                  "champion": "Irelia",
+                  "n": 24,
+                  "p_shrunk": 0.577,
+                  "p_low": 0.437,
+                  "p_high": 0.717
+                },
+                {
+                  "champion": "Ivern",
+                  "n": 28,
+                  "p_shrunk": 0.542,
+                  "p_low": 0.402,
+                  "p_high": 0.682
+                },
+                {
+                  "champion": "Janna",
+                  "n": 32,
+                  "p_shrunk": 0.507,
+                  "p_low": 0.367,
+                  "p_high": 0.647
+                },
+                {
+                  "champion": "Jarvan IV",
+                  "n": 36,
+                  "p_shrunk": 0.472,
+                  "p_low": 0.332,
+                  "p_high": 0.612
+                },
+                {
+                  "champion": "Jax",
+                  "n": 40,
+                  "p_shrunk": 0.437,
+                  "p_low": 0.297,
+                  "p_high": 0.577
+                }
+              ],
+              "comfort_champions": [
+                "Heimerdinger",
+                "Hwei",
+                "Illaoi",
+                "Irelia"
+              ]
+            },
+            {
+              "player_id": "demo-1-1",
+              "name": "Gale",
+              "role": "Jungle",
+              "pool": [
+                {
+                  "champion": "Jayce",
+                  "n": 13,
+                  "p_shrunk": 0.69,
+                  "p_low": 0.55,
+                  "p_high": 0.83
+                },
+                {
+                  "champion": "Jhin",
+                  "n": 17,
+                  "p_shrunk": 0.655,
+                  "p_low": 0.515,
+                  "p_high": 0.795
+                },
+                {
+                  "champion": "Jinx",
+                  "n": 21,
+                  "p_shrunk": 0.62,
+                  "p_low": 0.48,
+                  "p_high": 0.76
+                },
+                {
+                  "champion": "Kai'Sa",
+                  "n": 25,
+                  "p_shrunk": 0.585,
+                  "p_low": 0.445,
+                  "p_high": 0.725
+                },
+                {
+                  "champion": "Kalista",
+                  "n": 29,
+                  "p_shrunk": 0.55,
+                  "p_low": 0.41,
+                  "p_high": 0.69
+                },
+                {
+                  "champion": "Karma",
+                  "n": 33,
+                  "p_shrunk": 0.515,
+                  "p_low": 0.375,
+                  "p_high": 0.655
+                },
+                {
+                  "champion": "Karthus",
+                  "n": 37,
+                  "p_shrunk": 0.48,
+                  "p_low": 0.34,
+                  "p_high": 0.62
+                },
+                {
+                  "champion": "Kassadin",
+                  "n": 41,
+                  "p_shrunk": 0.445,
+                  "p_low": 0.305,
+                  "p_high": 0.585
+                }
+              ],
+              "comfort_champions": [
+                "Jayce",
+                "Jhin",
+                "Jinx",
+                "Kai'Sa"
+              ]
+            },
+            {
+              "player_id": "demo-1-2",
+              "name": "Hale",
+              "role": "Mid",
+              "pool": [
+                {
+                  "champion": "Katarina",
+                  "n": 14,
+                  "p_shrunk": 0.698,
+                  "p_low": 0.558,
+                  "p_high": 0.838
+                },
+                {
+                  "champion": "Kayle",
+                  "n": 18,
+                  "p_shrunk": 0.663,
+                  "p_low": 0.523,
+                  "p_high": 0.803
+                },
+                {
+                  "champion": "Kayn",
+                  "n": 22,
+                  "p_shrunk": 0.628,
+                  "p_low": 0.488,
+                  "p_high": 0.768
+                },
+                {
+                  "champion": "Kennen",
+                  "n": 26,
+                  "p_shrunk": 0.593,
+                  "p_low": 0.453,
+                  "p_high": 0.733
+                },
+                {
+                  "champion": "Kha'Zix",
+                  "n": 30,
+                  "p_shrunk": 0.558,
+                  "p_low": 0.418,
+                  "p_high": 0.698
+                },
+                {
+                  "champion": "Kindred",
+                  "n": 34,
+                  "p_shrunk": 0.523,
+                  "p_low": 0.383,
+                  "p_high": 0.663
+                },
+                {
+                  "champion": "Kled",
+                  "n": 38,
+                  "p_shrunk": 0.488,
+                  "p_low": 0.348,
+                  "p_high": 0.628
+                },
+                {
+                  "champion": "Kog'Maw",
+                  "n": 42,
+                  "p_shrunk": 0.453,
+                  "p_low": 0.313,
+                  "p_high": 0.593
+                }
+              ],
+              "comfort_champions": [
+                "Katarina",
+                "Kayle",
+                "Kayn",
+                "Kennen"
+              ]
+            },
+            {
+              "player_id": "demo-1-3",
+              "name": "Iona",
+              "role": "Bot",
+              "pool": [
+                {
+                  "champion": "LeBlanc",
+                  "n": 15,
+                  "p_shrunk": 0.706,
+                  "p_low": 0.566,
+                  "p_high": 0.846
+                },
+                {
+                  "champion": "Lee Sin",
+                  "n": 19,
+                  "p_shrunk": 0.671,
+                  "p_low": 0.531,
+                  "p_high": 0.811
+                },
+                {
+                  "champion": "Leona",
+                  "n": 23,
+                  "p_shrunk": 0.636,
+                  "p_low": 0.496,
+                  "p_high": 0.776
+                },
+                {
+                  "champion": "Lillia",
+                  "n": 27,
+                  "p_shrunk": 0.601,
+                  "p_low": 0.461,
+                  "p_high": 0.741
+                },
+                {
+                  "champion": "Lissandra",
+                  "n": 31,
+                  "p_shrunk": 0.566,
+                  "p_low": 0.426,
+                  "p_high": 0.706
+                },
+                {
+                  "champion": "Lucian",
+                  "n": 35,
+                  "p_shrunk": 0.531,
+                  "p_low": 0.391,
+                  "p_high": 0.671
+                },
+                {
+                  "champion": "Lulu",
+                  "n": 39,
+                  "p_shrunk": 0.496,
+                  "p_low": 0.356,
+                  "p_high": 0.636
+                },
+                {
+                  "champion": "Lux",
+                  "n": 43,
+                  "p_shrunk": 0.461,
+                  "p_low": 0.321,
+                  "p_high": 0.601
+                }
+              ],
+              "comfort_champions": [
+                "LeBlanc",
+                "Lee Sin",
+                "Leona",
+                "Lillia"
+              ]
+            },
+            {
+              "player_id": "demo-1-4",
+              "name": "Jory",
+              "role": "Support",
+              "pool": [
+                {
+                  "champion": "Malphite",
+                  "n": 16,
+                  "p_shrunk": 0.714,
+                  "p_low": 0.574,
+                  "p_high": 0.854
+                },
+                {
+                  "champion": "Maokai",
+                  "n": 20,
+                  "p_shrunk": 0.679,
+                  "p_low": 0.539,
+                  "p_high": 0.819
+                },
+                {
+                  "champion": "Master Yi",
+                  "n": 24,
+                  "p_shrunk": 0.644,
+                  "p_low": 0.504,
+                  "p_high": 0.784
+                },
+                {
+                  "champion": "Milio",
+                  "n": 28,
+                  "p_shrunk": 0.609,
+                  "p_low": 0.469,
+                  "p_high": 0.749
+                },
+                {
+                  "champion": "Miss Fortune",
+                  "n": 32,
+                  "p_shrunk": 0.574,
+                  "p_low": 0.434,
+                  "p_high": 0.714
+                },
+                {
+                  "champion": "Mordekaiser",
+                  "n": 36,
+                  "p_shrunk": 0.539,
+                  "p_low": 0.399,
+                  "p_high": 0.679
+                },
+                {
+                  "champion": "Morgana",
+                  "n": 40,
+                  "p_shrunk": 0.504,
+                  "p_low": 0.364,
+                  "p_high": 0.644
+                },
+                {
+                  "champion": "Nami",
+                  "n": 44,
+                  "p_shrunk": 0.469,
+                  "p_low": 0.329,
+                  "p_high": 0.609
+                }
+              ],
+              "comfort_champions": [
+                "Malphite",
+                "Maokai",
+                "Master Yi",
+                "Milio"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "teams": [
+    {
+      "name": "Northstar Foxes",
+      "players": [
+        {
+          "player_id": "demo-0-0",
+          "name": "Aster",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "Aatrox",
+              "n": 12,
+              "p_shrunk": 0.69,
+              "p_low": 0.55,
+              "p_high": 0.83
+            },
+            {
+              "champion": "Ahri",
+              "n": 16,
+              "p_shrunk": 0.655,
+              "p_low": 0.515,
+              "p_high": 0.795
+            },
+            {
+              "champion": "Akali",
+              "n": 20,
+              "p_shrunk": 0.62,
+              "p_low": 0.48,
+              "p_high": 0.76
+            },
+            {
+              "champion": "Alistar",
+              "n": 24,
+              "p_shrunk": 0.585,
+              "p_low": 0.445,
+              "p_high": 0.725
+            },
+            {
+              "champion": "Amumu",
+              "n": 28,
+              "p_shrunk": 0.55,
+              "p_low": 0.41,
+              "p_high": 0.69
+            },
+            {
+              "champion": "Anivia",
+              "n": 32,
+              "p_shrunk": 0.515,
+              "p_low": 0.375,
+              "p_high": 0.655
+            },
+            {
+              "champion": "Annie",
+              "n": 36,
+              "p_shrunk": 0.48,
+              "p_low": 0.34,
+              "p_high": 0.62
+            },
+            {
+              "champion": "Aphelios",
+              "n": 40,
+              "p_shrunk": 0.445,
+              "p_low": 0.305,
+              "p_high": 0.585
+            }
+          ],
+          "comfort_champions": [
+            "Aatrox",
+            "Ahri",
+            "Akali",
+            "Alistar"
+          ]
+        },
+        {
+          "player_id": "demo-0-1",
+          "name": "Bram",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Ashe",
+              "n": 13,
+              "p_shrunk": 0.698,
+              "p_low": 0.558,
+              "p_high": 0.838
+            },
+            {
+              "champion": "Aurelion Sol",
+              "n": 17,
+              "p_shrunk": 0.663,
+              "p_low": 0.523,
+              "p_high": 0.803
+            },
+            {
+              "champion": "Azir",
+              "n": 21,
+              "p_shrunk": 0.628,
+              "p_low": 0.488,
+              "p_high": 0.768
+            },
+            {
+              "champion": "Bard",
+              "n": 25,
+              "p_shrunk": 0.593,
+              "p_low": 0.453,
+              "p_high": 0.733
+            },
+            {
+              "champion": "Bel'Veth",
+              "n": 29,
+              "p_shrunk": 0.558,
+              "p_low": 0.418,
+              "p_high": 0.698
+            },
+            {
+              "champion": "Blitzcrank",
+              "n": 33,
+              "p_shrunk": 0.523,
+              "p_low": 0.383,
+              "p_high": 0.663
+            },
+            {
+              "champion": "Brand",
+              "n": 37,
+              "p_shrunk": 0.488,
+              "p_low": 0.348,
+              "p_high": 0.628
+            },
+            {
+              "champion": "Braum",
+              "n": 41,
+              "p_shrunk": 0.453,
+              "p_low": 0.313,
+              "p_high": 0.593
+            }
+          ],
+          "comfort_champions": [
+            "Ashe",
+            "Aurelion Sol",
+            "Azir",
+            "Bard"
+          ]
+        },
+        {
+          "player_id": "demo-0-2",
+          "name": "Cyra",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Briar",
+              "n": 14,
+              "p_shrunk": 0.706,
+              "p_low": 0.566,
+              "p_high": 0.846
+            },
+            {
+              "champion": "Caitlyn",
+              "n": 18,
+              "p_shrunk": 0.671,
+              "p_low": 0.531,
+              "p_high": 0.811
+            },
+            {
+              "champion": "Camille",
+              "n": 22,
+              "p_shrunk": 0.636,
+              "p_low": 0.496,
+              "p_high": 0.776
+            },
+            {
+              "champion": "Cassiopeia",
+              "n": 26,
+              "p_shrunk": 0.601,
+              "p_low": 0.461,
+              "p_high": 0.741
+            },
+            {
+              "champion": "Cho'Gath",
+              "n": 30,
+              "p_shrunk": 0.566,
+              "p_low": 0.426,
+              "p_high": 0.706
+            },
+            {
+              "champion": "Corki",
+              "n": 34,
+              "p_shrunk": 0.531,
+              "p_low": 0.391,
+              "p_high": 0.671
+            },
+            {
+              "champion": "Darius",
+              "n": 38,
+              "p_shrunk": 0.496,
+              "p_low": 0.356,
+              "p_high": 0.636
+            },
+            {
+              "champion": "Diana",
+              "n": 42,
+              "p_shrunk": 0.461,
+              "p_low": 0.321,
+              "p_high": 0.601
+            }
+          ],
+          "comfort_champions": [
+            "Briar",
+            "Caitlyn",
+            "Camille",
+            "Cassiopeia"
+          ]
+        },
+        {
+          "player_id": "demo-0-3",
+          "name": "Dax",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "Dr. Mundo",
+              "n": 15,
+              "p_shrunk": 0.714,
+              "p_low": 0.574,
+              "p_high": 0.854
+            },
+            {
+              "champion": "Draven",
+              "n": 19,
+              "p_shrunk": 0.679,
+              "p_low": 0.539,
+              "p_high": 0.819
+            },
+            {
+              "champion": "Ekko",
+              "n": 23,
+              "p_shrunk": 0.644,
+              "p_low": 0.504,
+              "p_high": 0.784
+            },
+            {
+              "champion": "Elise",
+              "n": 27,
+              "p_shrunk": 0.609,
+              "p_low": 0.469,
+              "p_high": 0.749
+            },
+            {
+              "champion": "Evelynn",
+              "n": 31,
+              "p_shrunk": 0.574,
+              "p_low": 0.434,
+              "p_high": 0.714
+            },
+            {
+              "champion": "Ezreal",
+              "n": 35,
+              "p_shrunk": 0.539,
+              "p_low": 0.399,
+              "p_high": 0.679
+            },
+            {
+              "champion": "Fiddlesticks",
+              "n": 39,
+              "p_shrunk": 0.504,
+              "p_low": 0.364,
+              "p_high": 0.644
+            },
+            {
+              "champion": "Fiora",
+              "n": 43,
+              "p_shrunk": 0.469,
+              "p_low": 0.329,
+              "p_high": 0.609
+            }
+          ],
+          "comfort_champions": [
+            "Dr. Mundo",
+            "Draven",
+            "Ekko",
+            "Elise"
+          ]
+        },
+        {
+          "player_id": "demo-0-4",
+          "name": "Eira",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Fizz",
+              "n": 16,
+              "p_shrunk": 0.722,
+              "p_low": 0.582,
+              "p_high": 0.862
+            },
+            {
+              "champion": "Galio",
+              "n": 20,
+              "p_shrunk": 0.687,
+              "p_low": 0.547,
+              "p_high": 0.827
+            },
+            {
+              "champion": "Garen",
+              "n": 24,
+              "p_shrunk": 0.652,
+              "p_low": 0.512,
+              "p_high": 0.792
+            },
+            {
+              "champion": "Gnar",
+              "n": 28,
+              "p_shrunk": 0.617,
+              "p_low": 0.477,
+              "p_high": 0.757
+            },
+            {
+              "champion": "Gragas",
+              "n": 32,
+              "p_shrunk": 0.582,
+              "p_low": 0.442,
+              "p_high": 0.722
+            },
+            {
+              "champion": "Graves",
+              "n": 36,
+              "p_shrunk": 0.547,
+              "p_low": 0.407,
+              "p_high": 0.687
+            },
+            {
+              "champion": "Gwen",
+              "n": 40,
+              "p_shrunk": 0.512,
+              "p_low": 0.372,
+              "p_high": 0.652
+            },
+            {
+              "champion": "Hecarim",
+              "n": 44,
+              "p_shrunk": 0.477,
+              "p_low": 0.337,
+              "p_high": 0.617
+            }
+          ],
+          "comfort_champions": [
+            "Fizz",
+            "Galio",
+            "Garen",
+            "Gnar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cobalt Comets",
+      "players": [
+        {
+          "player_id": "demo-1-0",
+          "name": "Fenn",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "Heimerdinger",
+              "n": 12,
+              "p_shrunk": 0.682,
+              "p_low": 0.542,
+              "p_high": 0.822
+            },
+            {
+              "champion": "Hwei",
+              "n": 16,
+              "p_shrunk": 0.647,
+              "p_low": 0.507,
+              "p_high": 0.787
+            },
+            {
+              "champion": "Illaoi",
+              "n": 20,
+              "p_shrunk": 0.612,
+              "p_low": 0.472,
+              "p_high": 0.752
+            },
+            {
+              "champion": "Irelia",
+              "n": 24,
+              "p_shrunk": 0.577,
+              "p_low": 0.437,
+              "p_high": 0.717
+            },
+            {
+              "champion": "Ivern",
+              "n": 28,
+              "p_shrunk": 0.542,
+              "p_low": 0.402,
+              "p_high": 0.682
+            },
+            {
+              "champion": "Janna",
+              "n": 32,
+              "p_shrunk": 0.507,
+              "p_low": 0.367,
+              "p_high": 0.647
+            },
+            {
+              "champion": "Jarvan IV",
+              "n": 36,
+              "p_shrunk": 0.472,
+              "p_low": 0.332,
+              "p_high": 0.612
+            },
+            {
+              "champion": "Jax",
+              "n": 40,
+              "p_shrunk": 0.437,
+              "p_low": 0.297,
+              "p_high": 0.577
+            }
+          ],
+          "comfort_champions": [
+            "Heimerdinger",
+            "Hwei",
+            "Illaoi",
+            "Irelia"
+          ]
+        },
+        {
+          "player_id": "demo-1-1",
+          "name": "Gale",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Jayce",
+              "n": 13,
+              "p_shrunk": 0.69,
+              "p_low": 0.55,
+              "p_high": 0.83
+            },
+            {
+              "champion": "Jhin",
+              "n": 17,
+              "p_shrunk": 0.655,
+              "p_low": 0.515,
+              "p_high": 0.795
+            },
+            {
+              "champion": "Jinx",
+              "n": 21,
+              "p_shrunk": 0.62,
+              "p_low": 0.48,
+              "p_high": 0.76
+            },
+            {
+              "champion": "Kai'Sa",
+              "n": 25,
+              "p_shrunk": 0.585,
+              "p_low": 0.445,
+              "p_high": 0.725
+            },
+            {
+              "champion": "Kalista",
+              "n": 29,
+              "p_shrunk": 0.55,
+              "p_low": 0.41,
+              "p_high": 0.69
+            },
+            {
+              "champion": "Karma",
+              "n": 33,
+              "p_shrunk": 0.515,
+              "p_low": 0.375,
+              "p_high": 0.655
+            },
+            {
+              "champion": "Karthus",
+              "n": 37,
+              "p_shrunk": 0.48,
+              "p_low": 0.34,
+              "p_high": 0.62
+            },
+            {
+              "champion": "Kassadin",
+              "n": 41,
+              "p_shrunk": 0.445,
+              "p_low": 0.305,
+              "p_high": 0.585
+            }
+          ],
+          "comfort_champions": [
+            "Jayce",
+            "Jhin",
+            "Jinx",
+            "Kai'Sa"
+          ]
+        },
+        {
+          "player_id": "demo-1-2",
+          "name": "Hale",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Katarina",
+              "n": 14,
+              "p_shrunk": 0.698,
+              "p_low": 0.558,
+              "p_high": 0.838
+            },
+            {
+              "champion": "Kayle",
+              "n": 18,
+              "p_shrunk": 0.663,
+              "p_low": 0.523,
+              "p_high": 0.803
+            },
+            {
+              "champion": "Kayn",
+              "n": 22,
+              "p_shrunk": 0.628,
+              "p_low": 0.488,
+              "p_high": 0.768
+            },
+            {
+              "champion": "Kennen",
+              "n": 26,
+              "p_shrunk": 0.593,
+              "p_low": 0.453,
+              "p_high": 0.733
+            },
+            {
+              "champion": "Kha'Zix",
+              "n": 30,
+              "p_shrunk": 0.558,
+              "p_low": 0.418,
+              "p_high": 0.698
+            },
+            {
+              "champion": "Kindred",
+              "n": 34,
+              "p_shrunk": 0.523,
+              "p_low": 0.383,
+              "p_high": 0.663
+            },
+            {
+              "champion": "Kled",
+              "n": 38,
+              "p_shrunk": 0.488,
+              "p_low": 0.348,
+              "p_high": 0.628
+            },
+            {
+              "champion": "Kog'Maw",
+              "n": 42,
+              "p_shrunk": 0.453,
+              "p_low": 0.313,
+              "p_high": 0.593
+            }
+          ],
+          "comfort_champions": [
+            "Katarina",
+            "Kayle",
+            "Kayn",
+            "Kennen"
+          ]
+        },
+        {
+          "player_id": "demo-1-3",
+          "name": "Iona",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "LeBlanc",
+              "n": 15,
+              "p_shrunk": 0.706,
+              "p_low": 0.566,
+              "p_high": 0.846
+            },
+            {
+              "champion": "Lee Sin",
+              "n": 19,
+              "p_shrunk": 0.671,
+              "p_low": 0.531,
+              "p_high": 0.811
+            },
+            {
+              "champion": "Leona",
+              "n": 23,
+              "p_shrunk": 0.636,
+              "p_low": 0.496,
+              "p_high": 0.776
+            },
+            {
+              "champion": "Lillia",
+              "n": 27,
+              "p_shrunk": 0.601,
+              "p_low": 0.461,
+              "p_high": 0.741
+            },
+            {
+              "champion": "Lissandra",
+              "n": 31,
+              "p_shrunk": 0.566,
+              "p_low": 0.426,
+              "p_high": 0.706
+            },
+            {
+              "champion": "Lucian",
+              "n": 35,
+              "p_shrunk": 0.531,
+              "p_low": 0.391,
+              "p_high": 0.671
+            },
+            {
+              "champion": "Lulu",
+              "n": 39,
+              "p_shrunk": 0.496,
+              "p_low": 0.356,
+              "p_high": 0.636
+            },
+            {
+              "champion": "Lux",
+              "n": 43,
+              "p_shrunk": 0.461,
+              "p_low": 0.321,
+              "p_high": 0.601
+            }
+          ],
+          "comfort_champions": [
+            "LeBlanc",
+            "Lee Sin",
+            "Leona",
+            "Lillia"
+          ]
+        },
+        {
+          "player_id": "demo-1-4",
+          "name": "Jory",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Malphite",
+              "n": 16,
+              "p_shrunk": 0.714,
+              "p_low": 0.574,
+              "p_high": 0.854
+            },
+            {
+              "champion": "Maokai",
+              "n": 20,
+              "p_shrunk": 0.679,
+              "p_low": 0.539,
+              "p_high": 0.819
+            },
+            {
+              "champion": "Master Yi",
+              "n": 24,
+              "p_shrunk": 0.644,
+              "p_low": 0.504,
+              "p_high": 0.784
+            },
+            {
+              "champion": "Milio",
+              "n": 28,
+              "p_shrunk": 0.609,
+              "p_low": 0.469,
+              "p_high": 0.749
+            },
+            {
+              "champion": "Miss Fortune",
+              "n": 32,
+              "p_shrunk": 0.574,
+              "p_low": 0.434,
+              "p_high": 0.714
+            },
+            {
+              "champion": "Mordekaiser",
+              "n": 36,
+              "p_shrunk": 0.539,
+              "p_low": 0.399,
+              "p_high": 0.679
+            },
+            {
+              "champion": "Morgana",
+              "n": 40,
+              "p_shrunk": 0.504,
+              "p_low": 0.364,
+              "p_high": 0.644
+            },
+            {
+              "champion": "Nami",
+              "n": 44,
+              "p_shrunk": 0.469,
+              "p_low": 0.329,
+              "p_high": 0.609
+            }
+          ],
+          "comfort_champions": [
+            "Malphite",
+            "Maokai",
+            "Master Yi",
+            "Milio"
+          ]
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "game_number": 1,
+      "winner_side": "Blue",
+      "picks": {
+        "Blue": [
+          "Aatrox",
+          "Ashe",
+          "Briar",
+          "Dr. Mundo",
+          "Fizz"
+        ],
+        "Red": [
+          "Heimerdinger",
+          "Jayce",
+          "Katarina",
+          "LeBlanc",
+          "Malphite"
+        ]
+      }
+    },
+    {
+      "game_number": 2,
+      "winner_side": "Red",
+      "picks": {
+        "Blue": [
+          "Ahri",
+          "Aurelion Sol",
+          "Caitlyn",
+          "Draven",
+          "Galio"
+        ],
+        "Red": [
+          "Hwei",
+          "Jhin",
+          "Kayle",
+          "Lee Sin",
+          "Maokai"
+        ]
+      }
+    },
+    {
+      "game_number": 3,
+      "winner_side": "Blue",
+      "picks": {
+        "Blue": [
+          "Akali",
+          "Azir",
+          "Camille",
+          "Ekko",
+          "Garen"
+        ],
+        "Red": [
+          "Illaoi",
+          "Jinx",
+          "Kayn",
+          "Leona",
+          "Master Yi"
+        ]
+      }
+    },
+    {
+      "game_number": 4,
+      "winner_side": "Red",
+      "picks": {
+        "Blue": [
+          "Alistar",
+          "Bard",
+          "Cassiopeia",
+          "Elise",
+          "Gnar"
+        ],
+        "Red": [
+          "Irelia",
+          "Kai'Sa",
+          "Kennen",
+          "Lillia",
+          "Milio"
+        ]
+      }
+    },
+    {
+      "game_number": 5,
+      "winner_side": "Blue",
+      "picks": {
+        "Blue": [
+          "Amumu",
+          "Bel'Veth",
+          "Cho'Gath",
+          "Evelynn",
+          "Gragas"
+        ],
+        "Red": [
+          "Ivern",
+          "Kalista",
+          "Kha'Zix",
+          "Lissandra",
+          "Miss Fortune"
+        ]
+      }
+    }
+  ],
+  "draft_lab": {
+    "team_a": "Northstar Foxes",
+    "team_b": "Cobalt Comets",
+    "game_number": 3,
+    "probability_a": 0.48225745272227183,
+    "sample_size": 1,
+    "model_label": "Synthetic illustrative estimator, not fitted P06",
+    "contributions": [
+      {
+        "feature": "Team strength",
+        "value": 0.048,
+        "n": 1
+      },
+      {
+        "feature": "Comfort score",
+        "value": 0.045,
+        "n": 1
+      },
+      {
+        "feature": "First-time picks",
+        "value": -0.12,
+        "n": 1
+      },
+      {
+        "feature": "Pool depletion",
+        "value": -0.044,
+        "n": 1
+      }
+    ]
+  },
+  "series_sim": {
+    "simulations_per_policy": 500,
+    "tuning_warning": "Tuning used a single series and the objective was flat; the selected values are not informative.",
+    "depletion_curve": [
+      {
+        "game_number": 1,
+        "blocked_share": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.04,
+        "n": 500
+      },
+      {
+        "game_number": 2,
+        "blocked_share": 0.18,
+        "ci_low": 0.13999999999999999,
+        "ci_high": 0.22,
+        "n": 500
+      },
+      {
+        "game_number": 3,
+        "blocked_share": 0.34,
+        "ci_low": 0.30000000000000004,
+        "ci_high": 0.38,
+        "n": 500
+      },
+      {
+        "game_number": 4,
+        "blocked_share": 0.47,
+        "ci_low": 0.43,
+        "ci_high": 0.51,
+        "n": 500
+      },
+      {
+        "game_number": 5,
+        "blocked_share": 0.59,
+        "ci_low": 0.5499999999999999,
+        "ci_high": 0.63,
+        "n": 500
+      }
+    ],
+    "greedy": {
+      "probability": 0.442,
+      "ci_low": 0.39874277374955414,
+      "ci_high": 0.486141649743986,
+      "n": 500
+    },
+    "reserve": {
+      "probability": 0.442,
+      "ci_low": 0.39874277374955414,
+      "ci_high": 0.486141649743986,
+      "n": 500
+    },
+    "difference": {
+      "value": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 500
+    },
+    "replay": {
+      "probability": 0.444,
+      "ci_low": 0.4007074870111782,
+      "ci_high": 0.4881464391205158,
+      "fixed_games": [
+        1,
+        2
+      ],
+      "fixed_wins_a": 1,
+      "fixed_wins_b": 1,
+      "reserved_champions": [],
+      "n": 500,
+      "disclaimer": "Scenario analysis. The real opponent would have adapted differently."
+    },
+    "replay_greedy": {
+      "probability": 0.444,
+      "ci_low": 0.4007074870111782,
+      "ci_high": 0.4881464391205158,
+      "fixed_games": [
+        1,
+        2
+      ],
+      "n": 500
+    }
+  }
+}
