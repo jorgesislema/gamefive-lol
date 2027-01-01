@@ -1,0 +1,39 @@
+{
+  "simulations_per_policy": 10000,
+  "seed": 42,
+  "best_of": 5,
+  "ban_rate": 0.1,
+  "tau": 0.45,
+  "lookahead": 1,
+  "greedy_win_probability": 0.4736,
+  "greedy_ci_95": [
+    0.4638221026051651,
+    0.48339817250880657
+  ],
+  "reserve_win_probability": 0.4714,
+  "reserve_ci_95": [
+    0.4616253221014646,
+    0.48119664260533795
+  ],
+  "reserve_minus_greedy": -0.0022,
+  "difference_ci_95": [
+    -0.0034,
+    -0.0011
+  ],
+  "replay_fixed_games": [
+    1,
+    2
+  ],
+  "replay_series_win_probability": 0.5515,
+  "replay_ci_95": [
+    0.5417306337532187,
+    0.5612298144146016
+  ],
+  "replay_greedy_win_probability": 0.5518,
+  "replay_greedy_ci_95": [
+    0.5420311290949323,
+    0.5615290886738654
+  ],
+  "replay_fixed_wins_a": 1,
+  "replay_fixed_wins_b": 1
+}
